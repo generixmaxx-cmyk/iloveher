@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Baby 💙</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- BACKGROUND -->
+    <!-- ============================= -->
+
+    <div class="background">
+
+        <span class="decor d1">♡</span>
+        <span class="decor d2">✦</span>
+        <span class="decor d3">💙</span>
+        <span class="decor d4">✧</span>
+        <span class="decor d5">♡</span>
+        <span class="decor d6">✦</span>
+        <span class="decor d7">💙</span>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- PROGRESS -->
+    <!-- ============================= -->
+
+    <div class="progress-container" id="progress-container">
+
+        <div class="progress-dots">
+
+            <span class="progress-dot active"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+
+        </div>
+
+        <div class="progress-text" id="progress-text">
+            just getting started 💙
+        </div>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- MAIN -->
+    <!-- ============================= -->
+
+    <main>
+
+
+        <!-- ============================= -->
+        <!-- INTRO -->
+        <!-- ============================= -->
+
+        <section class="screen active" id="intro-screen">
+
+            <div class="card intro-card">
+
+                <div class="intro-heart">
+                    💙
+                </div>
+
+                <p class="eyebrow">
+                    A LITTLE SOMETHING FROM LINO
+                </p>
+
+                <h1>
+                    HAPPY NATIONAL<br>
+                    GIRLFRIENDS DAY<br>
+                    <span>BABY 💙</span>
+                </h1>
+
+                <p class="subtitle">
+                    I made something for you hehe...
+                </p>
+
+                <button class="primary-button" id="enter-btn">
+                    ✨ PRESS TO ENTER ✨
+                </button>
+
+                <p class="tiny-text">
+                    warning: extreme levels of cheesiness ahead ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- WHEEL -->
+        <!-- ============================= -->
+
+        <section class="screen" id="wheel-screen">
+
+            <div class="card">
+
+                <div class="step">
+                    01 / 05
+                </div>
+
+                <h2>🎡 Spin the wheel!</h2>
+
+                <p class="subtitle">
+                    Let's see what you get, baby 👀💙
+                </p>
+
+
+                <div class="wheel-area">
+
+                    <div class="pointer">
+                        ▼
+                    </div>
+
+                    <div class="wheel" id="wheel">
+
+                        <div class="wheel-prize p1">₱200</div>
+                        <div class="wheel-prize p2">₱400</div>
+                        <div class="wheel-prize p3">₱600</div>
+                        <div class="wheel-prize p4">₱800</div>
+                        <div class="wheel-prize p5">₱1,000</div>
+
+                        <div class="wheel-center">
+                            💙
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="primary-button"
+                    id="spin-btn"
+                >
+                    🎡 SPIN!
+                </button>
+
+
+                <div class="wheel-result" id="wheel-result">
+
+                    <div id="prize-text">
+                        YOU GOT ₱___!!! 💙
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="secondary-button hidden"
+                    id="wheel-continue"
+                >
+                    Continue →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- REWARD -->
+        <!-- ============================= -->
+
+        <section class="screen" id="reward-screen">
+
+            <div class="card">
+
+                <div class="step">
+                    02 / 05
+                </div>
+
+                <h2>
+                    What do you like to receive? 💙
+                </h2>
+
+                <p class="subtitle">
+                    Only pick one hehe 👀
+                </p>
+
+
+                <div class="reward-grid">
+
+                    <button
+                        class="reward-option"
+                        data-reward="Issy"
+                    >
+                        <span>💄</span>
+                        <strong>Issy</strong>
+                    </button>
+
+
+                    <button
+                        class="reward-option"
+                        data-reward="Coke Float"
+                    >
+                        <span>🥤</span>
+                        <strong>Coke Float</strong>
+                    </button>
+
+
+                    <button
+                        class="reward-option"
+                        data-reward="Lablab"
+                    >
+                        <span>🫶</span>
+                        <strong>Lablab</strong>
+                    </button>
+
+
+                    <button
+                        class="reward-option"
+                        data-reward="Figma Subscription"
+                    >
+                        <span>🎨</span>
+                        <strong>Figma Subscription</strong>
+                    </button>
+
+
+                    <button
+                        class="reward-option wide"
+                        data-reward="Spotify 1 Year Premium"
+                    >
+                        <span>🎵</span>
+                        <strong>Spotify 1 Year Premium</strong>
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="selection-message"
+                    id="selection-message"
+                >
+                    Choose one, baby 👀
+                </div>
+
+
+                <button
+                    class="secondary-button disabled"
+                    id="reward-continue"
+                    disabled
+                >
+                    Continue 💙
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- APOLOGY -->
+        <!-- ============================= -->
+
+        <section class="screen" id="apology-screen">
+
+            <div
+                class="card apology-card"
+                id="apology-card"
+            >
+
+                <div class="step">
+                    03 / 05
+                </div>
+
+                <div class="sad-face">
+                    🥺
+                </div>
+
+                <h2>
+                    I'm sorry na baby,<br>
+                    please forgive me na 🥺💙
+                </h2>
+
+                <p class="subtitle">
+                    I am literally asking nicely...
+                </p>
+
+
+                <div class="apology-area">
+
+                    <button
+                        class="primary-button"
+                        id="forgive-btn"
+                    >
+                        💙 I forgive you
+                    </button>
+
+
+                    <button
+                        class="no-button"
+                        id="no-btn"
+                    >
+                        no
+                    </button>
+
+                </div>
+
+
+                <p
+                    class="tiny-text"
+                    id="no-message"
+                >
+                    choose wisely... 👀
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- LOVE METER -->
+        <!-- ============================= -->
+
+        <section class="screen" id="love-screen">
+
+            <div class="card">
+
+                <div class="step">
+                    04 / 05
+                </div>
+
+                <div
+                    class="love-icon"
+                    id="love-icon"
+                >
+                    💙
+                </div>
+
+                <h2>
+                    How much do you love Lino? 💙
+                </h2>
+
+                <p
+                    class="subtitle"
+                    id="love-reaction"
+                >
+                    Be honest... 👀
+                </p>
+
+
+                <div class="percentage">
+                    <span id="love-value">50</span>%
+                </div>
+
+
+                <div class="love-slider-area">
+
+                    <div class="love-track">
+
+                        <div
+                            class="love-progress"
+                            id="love-progress"
+                        ></div>
+
+                        <input
+                            type="range"
+                            id="love-slider"
+                            min="0"
+                            max="100"
+                            value="50"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="love-labels">
+                    <span>😭</span>
+                    <span>🥺</span>
+                    <span>👀</span>
+                    <span>😳</span>
+                    <span>🥰</span>
+                    <span>💙</span>
+                </div>
+
+
+                <div
+                    class="love-message"
+                    id="love-message"
+                >
+                    Hmm... interesting 🤨
+                </div>
+
+
+                <button
+                    class="secondary-button hidden"
+                    id="love-continue"
+                >
+                    Continue →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- END -->
+        <!-- ============================= -->
+
+        <section class="screen" id="ending-screen">
+
+            <div class="card ending-card">
+
+                <div class="celebration">
+                    🎉
+                </div>
+
+                <div class="final-heart">
+                    💙
+                </div>
+
+                <h1>
+                    HAPPY NATIONAL<br>
+                    GFs DAY BABY!
+                </h1>
+
+                <div class="heart-row">
+                    💙 ✨ 💙 ✨ 💙
+                </div>
+
+                <h2 class="love-you">
+                    I love youuuuu 🫶
+                </h2>
+
+                <p class="ending-text">
+                    Thank you for playing my very serious
+                    and extremely professional girlfriend game.
+                </p>
+
+                <div class="signature">
+                    — Love, Lino 💙
+                </div>
+
+                <div class="final-sparkles">
+                    ✦ ♡ ✧ 💙 ✦ ♡ ✧
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- CONFETTI -->
+
+    <div id="confetti-container"></div>
+
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}"
+    ></script>
+
+</body>
+</html>
